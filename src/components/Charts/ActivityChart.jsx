@@ -47,7 +47,6 @@ function ActivityChart() {
     async function fetchActivity() {
       try {
         const data = await getUserActivity(12);
-        console.log(data);
 
         const sessions = Array.isArray(data.sessions) ? data.sessions : [];
 
